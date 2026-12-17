@@ -357,10 +357,15 @@ Guodao Sun*, <span style="color: #2174A8;">Tong Li</span> & Ronghua Liang<br>
 </div>
 </div>
 
-## Awards & Competitions 🏆
+## Patents & Copyrights 📜
+- 基于密集视觉注意力与网格约束对齐的图像重定向方法(专利), 2026
+- 多模态图标推理评测系统v1.0(软著), 2026
+  
 
-- 第八届中国研究生智慧城市技术与创意设计大赛，国家级三等奖，2023
-- 第十一届中国大学生服务外包创新创业大赛，国家三等奖，2020
+## Awards & Competitions 🏆
+- 浙江省文化广电旅游“金潮杯”科技和产业创新融合竞赛, 省部级三等奖, 2026
+- 第八届中国研究生智慧城市技术与创意设计大赛, 国家级三等奖, 2023
+- 第十一届中国大学生服务外包创新创业大赛, 国家三等奖, 2020
           
 
 ## Academic Service & Review 📝
@@ -374,7 +379,7 @@ Guodao Sun*, <span style="color: #2174A8;">Tong Li</span> & Ronghua Liang<br>
 - IUI 2027
   
 **Conference Reviewer**
-- Visualization: <span style="color: #2174A8;">IEEE Vis</span> (2023, 2024), <span style="color: #2174A8;">Euro Vis</span> (2025), <span style="color: #2174A8;">China Vis</span> (2022, 2023, 2024), <span style="color: #2174A8;">China Graph</span> (2024)
+- Visualization: <span style="color: #2174A8;">IEEE Vis</span> (2023, 2024), <span style="color: #2174A8;">Euro Vis</span> (2025, 2027), <span style="color: #2174A8;">China Vis</span> (2022, 2023, 2024), <span style="color: #2174A8;">China Graph</span> (2024)
 - Machine Learning & AI: <span style="color: #2174A8;">ICLR</span> (2024, 2026), <span style="color: #2174A8;">ACM MM</span> (2025, 2026), <span style="color: #2174A8;">CogSci</span> (2025, 2026)
 - Human-Computer Interaction: <span style="color: #2174A8;">UbiComp/ISWC</span> (2024), <span style="color: #2174A8;">CUI</span> (2025), <span style="color: #2174A8;">HAI</span> (2024), <span style="color: #2174A8;">ACM SUI</span> (2024)
 - Others: <span style="color: #2174A8;">IEEE VR</span> (2026), <span style="color: #2174A8;">CGI</span> (2025), <span style="color: #2174A8;">ICIS</span> (2025)
