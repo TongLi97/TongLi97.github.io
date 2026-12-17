@@ -17,7 +17,7 @@ classes: wide
   <a href="#alumni" style="color: #2174A8; text-decoration: none; font-weight: 600;">Alumni</a>
 </div>
 
-## About the Lab {#about}
+## About the Lab
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; background-color: #f6f8fa; border: 1px solid #e1e4e8; border-left: 4px solid #2174A8; padding: 20px 24px; border-radius: 8px; margin-bottom: 24px;">
   <div style="flex: 0 0 auto;">
@@ -78,7 +78,7 @@ classes: wide
 
 ---
 
-## 竞赛 & 获奖 🏆 {#projects}
+## 竞赛 & 获奖 🏆
 
 <!-- 成果展示卡片（视频 / PPT / Demo，一行2个） -->
 <div style="display: flex; flex-wrap: wrap; gap: 20px; margin: 20px 0 30px 0;">
@@ -121,24 +121,26 @@ classes: wide
 <!-- 具体获奖列表 -->
 **Selected Competition Awards**
 
-- <span style="color: #2174A8; font-weight: bold;">[2026]</span> **First Prize**, [Competition Name] — *Project Title* (Students: Name A, Name B)
-- <span style="color: #2174A8; font-weight: bold;">[2025]</span> **National Third Prize**, [Competition Name] — *Project Title* (Students: Name C, Name D)
-- <span style="color: #2174A8; font-weight: bold;">[2025]</span> **Provincial Second Prize**, [Competition Name] — *Project Title* (Students: Name E, Name F)
+- 浙江省文化广电旅游“金潮杯”科技和产业创新融合竞赛, **省部级三等奖**, 2026.
 
 ---
 
-## 在读学生 👥 {#members}
+## 在读学生 👥
 
-- **鹿 瑶**，<span style="color: #2174A8;">研究生</span>，2025 – 至今。论文1篇，专利1项，省部级竞赛三等奖，一等奖学金
-- **杨嘉陵**，<span style="color: #2174A8;">研究生</span>，2025 – 至今。论文1篇，专利1项，省部级竞赛三等奖，省级新苗立项，一等奖学金
-- **张芷若**，<span style="color: #2174A8;">研究生</span>，2025 – 至今。论文1篇，专利1项，省部级竞赛三等奖
-- **梁瑞暘**，<span style="color: #2174A8;">研究生</span>，2025 – 至今。论文1篇，软著1项，省部级竞赛三等奖
-- **丰润妍**，<span style="color: #2174A8;">本科生</span>，2024 – 至今
-- **祝晶晶**，<span style="color: #2174A8;">本科生</span>，2024 – 至今
+<div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px; font-size: 14.5px;">
+  <div><strong>鹿　瑶</strong>, <span style="color: #2174A8;">研究生</span>, 2025 – 至今. <span style="margin-left: 8px; font-size: 12.5px; background-color: #E6F3FF; color: #1B5A87; padding: 2px 8px; border-radius: 4px;">论文1篇 · 专利1项 · 省部级竞赛三等奖 · 一等奖学金</span></div>
+  <div><strong>杨嘉陵</strong>, <span style="color: #2174A8;">研究生</span>, 2025 – 至今. <span style="margin-left: 8px; font-size: 12.5px; background-color: #E6F3FF; color: #1B5A87; padding: 2px 8px; border-radius: 4px;">论文1篇 · 专利1项 · 省部级竞赛三等奖 · 省级新苗立项 · 一等奖学金</span></div>
+  <div><strong>张芷若</strong>, <span style="color: #2174A8;">研究生</span>, 2025 – 至今. <span style="margin-left: 8px; font-size: 12.5px; background-color: #E6F3FF; color: #1B5A87; padding: 2px 8px; border-radius: 4px;">论文1篇 · 专利1项 · 省部级竞赛三等奖</span></div>
+  <div><strong>梁瑞暘</strong>, <span style="color: #2174A8;">研究生</span>, 2025 – 至今. <span style="margin-left: 8px; font-size: 12.5px; background-color: #E6F3FF; color: #1B5A87; padding: 2px 8px; border-radius: 4px;">论文1篇 · 软著1项 · 省部级竞赛三等奖</span></div>
+  <div><strong>丰润妍</strong>, <span style="color: #2174A8;">本科生</span>, 2024 – 至今.</div>
+  <div><strong>祝晶晶</strong>, <span style="color: #2174A8;">本科生</span>, 2024 – 至今.</div>
+</div>
+
+
 
 ---
 
-## 指导学生及毕业去向 🎓 {#alumni}
+## 指导学生及毕业去向 🎓
 
 <!-- - **姓名 D**，<span style="color: #2174A8;">研究生</span>，2023 – 2026，字节跳动 -->
 <!-- - **姓名 E**，<span style="color: #2174A8;">本科生</span>，2022 – 2026，XX大学（读研） -->
